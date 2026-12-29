@@ -1,0 +1,51 @@
+{
+  "name": "steam-page-lint",
+  "version": "0.1.0",
+  "description": "Pre-launch lint for Steam store pages: 28 rules for screenshots, short description translations/fallbacks, About BBCode, system requirements, store assets and more — a zero-dependency CLI and GitHub Action with JSON/Markdown/SARIF output.",
+  "type": "module",
+  "license": "MIT",
+  "author": "zciop",
+  "homepage": "https://github.com/zciop/steam-page-lint",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zciop/steam-page-lint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zciop/steam-page-lint/issues"
+  },
+  "bin": {
+    "steam-page-lint": "./src/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/api.mjs"
+  },
+  "files": [
+    "src",
+    "schema",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "lint:examples": "node src/cli.mjs --file examples/bad-sample --assets examples/bad-sample/assets; node src/cli.mjs --file examples/good-sample --assets examples/good-sample/assets",
+    "selfcheck": "node src/cli.mjs --file examples/good-sample --assets examples/good-sample/assets --fail-on info"
+  },
+  "keywords": [
+    "steam",
+    "steamworks",
+    "store-page",
+    "linter",
+    "lint",
+    "localization",
+    "i18n",
+    "indie-game",
+    "preflight",
+    "sarif",
+    "github-action",
+    "appdetails"
+  ]
+}

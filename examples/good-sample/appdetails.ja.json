@@ -1,0 +1,99 @@
+{
+  "990002": {
+    "success": true,
+    "data": {
+      "type": "game",
+      "steam_appid": 990002,
+      "required_age": 0,
+      "is_free": false,
+      "name": "Good Sample: スターライト・ベーカリー",
+      "supported_languages": "English, Korean, Japanese, Simplified Chinese",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/header.jpg",
+      "website": "https://example.com/starlight-bakery",
+      "pc_requirements": {
+        "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 64-bit</li><li><strong>Processor:</strong> Dual core 2.4 GHz</li><li><strong>Memory:</strong> 8 GB RAM</li><li><strong>Storage:</strong> 2 GB available space</li></ul>"
+      },
+      "mac_requirements": {
+        "minimum": ""
+      },
+      "linux_requirements": {
+        "minimum": ""
+      },
+      "developers": [
+        "Starlight Studio"
+      ],
+      "publishers": [
+        "Starlight Studio"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "price_overview": {
+        "currency": "USD",
+        "initial": 999,
+        "final": 999,
+        "discount_percent": 0,
+        "final_formatted": "$9.99"
+      },
+      "screenshots": [
+        {
+          "id": 0,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot1/ss_shot1.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot1/ss_shot1.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 1,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot2/ss_shot2.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot2/ss_shot2.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 2,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot3/ss_shot3.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot3/ss_shot3.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 3,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot4/ss_shot4.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot4/ss_shot4.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 4,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot5/ss_shot5.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot5/ss_shot5.600x338.jpg?t=1700000002"
+        }
+      ],
+      "movies": [
+        {
+          "id": 1,
+          "name": "Announcement Trailer",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/movie.jpg"
+        }
+      ],
+      "genres": [
+        {
+          "id": "4",
+          "description": "Casual"
+        },
+        {
+          "id": "28",
+          "description": "Simulation"
+        }
+      ],
+      "release_date": {
+        "coming_soon": true,
+        "date": "Mar 15, 2027"
+      },
+      "categories": [
+        {
+          "id": 2,
+          "description": "Single-player"
+        }
+      ],
+      "short_description": "Good Sample: スターライト・ベーカリーは、ひとりで楽しむ居心地の良いパン屋シミュレーションです。パンを焼き、ケーキを飾り、灯りのともる小さな村の住人たちをお迎えしましょう。毎朝レシピを選び、自分のペースでお店を育てていきます。",
+      "about_the_game": "<h2 class=\"bb_tag\">灯りのともる村の小さなパン屋</h2>\n<p class=\"bb_paragraph\">Good Sample: スターライト・ベーカリーは、小麦粉と炎、そして焼きたてのパンがくれる静かな喜びを描いたシングルプレイのシミュレーションゲームです。灯りのともる小さな村の外れにあるパン屋を受け継ぎ、毎朝温かいパンの香りとともに一日を始めましょう。</p>\n<p class=\"bb_paragraph\">その日の予定を立て、生地をこね、パンを焼き、ケーキを飾り付けて村の人々の注文に応えます。レシピごとにリズムは異なり、あるパンは忍耐を、あるパンは手際の良さを求めます。評判が上がるほど新しいお客さんが訪れ、小さな物語やお願いを届けてくれます。</p>\n<p class=\"bb_paragraph\">季節ごとにはお祭りが開かれ、特別な材料と限定メニューが登場します。春は苺のタルト、夏は冷たい果実のデザート、秋は栗とさつまいものパン、冬は温かいシュトレンを焼いて、村の人たちと分け合いましょう。</p>\n<p class=\"bb_paragraph\">材料は自分の畑で育てたり、近所の農家と交換したりして手に入れられます。小麦やバター、卵の状態によってパンの食感と香りは変わるので、良い材料を見極める目も大切な技術のひとつです。焼き上がったパンは棚に並べ、お客さんに選んでもらいましょう。お店の評判が上がると、遠くの町から旅人が訪れることもあります。</p>\n<p class=\"bb_paragraph\">朝の仕込みから夕方の閉店まで、自分のペースで一日を過ごせます。家具や植物、照明を自由に組み合わせて、自分だけの居心地の良いお店を作り上げてください。BGMには穏やかなピアノ曲を収録し、季節の風景とともにゆったりとした時間をお届けします。</p>\n<p class=\"bb_paragraph\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/extras/bakery_ja_01.jpg\"></p>\n<h2 class=\"bb_tag\">主な特徴</h2>\n<ul class=\"bb_ul\"><li>素朴なサワードウから重ねたケーキまで40種類以上のレシピ</li><li>家具や植物、暖かな照明でお店を飾り付け</li><li>小さな物語やお願いを持って訪れる村の人々</li><li>時間に追われず、自分のペースで楽しめるゆったりとした遊び</li></ul>",
+      "detailed_description": "<h2 class=\"bb_tag\">灯りのともる村の小さなパン屋</h2>\n<p class=\"bb_paragraph\">Good Sample: スターライト・ベーカリーは、小麦粉と炎、そして焼きたてのパンがくれる静かな喜びを描いたシングルプレイのシミュレーションゲームです。灯りのともる小さな村の外れにあるパン屋を受け継ぎ、毎朝温かいパンの香りとともに一日を始めましょう。</p>\n<p class=\"bb_paragraph\">その日の予定を立て、生地をこね、パンを焼き、ケーキを飾り付けて村の人々の注文に応えます。レシピごとにリズムは異なり、あるパンは忍耐を、あるパンは手際の良さを求めます。評判が上がるほど新しいお客さんが訪れ、小さな物語やお願いを届けてくれます。</p>\n<p class=\"bb_paragraph\">季節ごとにはお祭りが開かれ、特別な材料と限定メニューが登場します。春は苺のタルト、夏は冷たい果実のデザート、秋は栗とさつまいものパン、冬は温かいシュトレンを焼いて、村の人たちと分け合いましょう。</p>\n<p class=\"bb_paragraph\">材料は自分の畑で育てたり、近所の農家と交換したりして手に入れられます。小麦やバター、卵の状態によってパンの食感と香りは変わるので、良い材料を見極める目も大切な技術のひとつです。焼き上がったパンは棚に並べ、お客さんに選んでもらいましょう。お店の評判が上がると、遠くの町から旅人が訪れることもあります。</p>\n<p class=\"bb_paragraph\">朝の仕込みから夕方の閉店まで、自分のペースで一日を過ごせます。家具や植物、照明を自由に組み合わせて、自分だけの居心地の良いお店を作り上げてください。BGMには穏やかなピアノ曲を収録し、季節の風景とともにゆったりとした時間をお届けします。</p>\n<p class=\"bb_paragraph\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/extras/bakery_ja_01.jpg\"></p>\n<h2 class=\"bb_tag\">主な特徴</h2>\n<ul class=\"bb_ul\"><li>素朴なサワードウから重ねたケーキまで40種類以上のレシピ</li><li>家具や植物、暖かな照明でお店を飾り付け</li><li>小さな物語やお願いを持って訪れる村の人々</li><li>時間に追われず、自分のペースで楽しめるゆったりとした遊び</li></ul>"
+    }
+  }
+}

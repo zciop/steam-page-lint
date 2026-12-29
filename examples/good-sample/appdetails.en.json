@@ -1,0 +1,99 @@
+{
+  "990002": {
+    "success": true,
+    "data": {
+      "type": "game",
+      "steam_appid": 990002,
+      "required_age": 0,
+      "is_free": false,
+      "name": "Good Sample: Starlight Bakery",
+      "supported_languages": "English, Korean, Japanese, Simplified Chinese",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/header.jpg",
+      "website": "https://example.com/starlight-bakery",
+      "pc_requirements": {
+        "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 64-bit</li><li><strong>Processor:</strong> Dual core 2.4 GHz</li><li><strong>Memory:</strong> 8 GB RAM</li><li><strong>Storage:</strong> 2 GB available space</li></ul>"
+      },
+      "mac_requirements": {
+        "minimum": ""
+      },
+      "linux_requirements": {
+        "minimum": ""
+      },
+      "developers": [
+        "Starlight Studio"
+      ],
+      "publishers": [
+        "Starlight Studio"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "price_overview": {
+        "currency": "USD",
+        "initial": 999,
+        "final": 999,
+        "discount_percent": 0,
+        "final_formatted": "$9.99"
+      },
+      "screenshots": [
+        {
+          "id": 0,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot1/ss_shot1.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot1/ss_shot1.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 1,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot2/ss_shot2.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot2/ss_shot2.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 2,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot3/ss_shot3.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot3/ss_shot3.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 3,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot4/ss_shot4.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot4/ss_shot4.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 4,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot5/ss_shot5.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot5/ss_shot5.600x338.jpg?t=1700000002"
+        }
+      ],
+      "movies": [
+        {
+          "id": 1,
+          "name": "Announcement Trailer",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/movie.jpg"
+        }
+      ],
+      "genres": [
+        {
+          "id": "4",
+          "description": "Casual"
+        },
+        {
+          "id": "28",
+          "description": "Simulation"
+        }
+      ],
+      "release_date": {
+        "coming_soon": true,
+        "date": "Mar 15, 2027"
+      },
+      "categories": [
+        {
+          "id": 2,
+          "description": "Single-player"
+        }
+      ],
+      "short_description": "Good Sample: Starlight Bakery is a cozy single-player bakery simulation. Bake bread, decorate cakes, and welcome the townsfolk of a quiet lantern-lit village. Plan your mornings, unlock 40 recipes, and grow your little shop at your own pace.",
+      "about_the_game": "<h2 class=\"bb_tag\">A cozy bakery in a lantern-lit village</h2>\n<p class=\"bb_paragraph\">Good Sample: Starlight Bakery is a single-player simulation game about flour, fire, and the quiet joy of a well-baked loaf. You take over a small bakery at the edge of a lantern-lit village, where every morning begins with the smell of warm bread and a fresh list of orders from the townsfolk.</p>\n<p class=\"bb_paragraph\">Plan your day, mix dough, shape loaves, and decorate cakes for festivals and quiet afternoons alike. Each recipe has its own rhythm: some reward patience, others a steady hand. As your reputation grows, new customers arrive with stories to tell and requests to fill.</p>\n<p class=\"bb_paragraph\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/extras/bakery_01.jpg\"></p>\n<h2 class=\"bb_tag\">Features</h2>\n<ul class=\"bb_ul\"><li>Bake more than 40 recipes, from simple sourdough to layered celebration cakes</li><li>Decorate your shop with furniture, plants, and warm lighting</li><li>Meet a cast of villagers who visit with requests and small stories</li><li>Relax at your own pace with no timers and no fail states</li></ul>",
+      "detailed_description": "<h2 class=\"bb_tag\">A cozy bakery in a lantern-lit village</h2>\n<p class=\"bb_paragraph\">Good Sample: Starlight Bakery is a single-player simulation game about flour, fire, and the quiet joy of a well-baked loaf. You take over a small bakery at the edge of a lantern-lit village, where every morning begins with the smell of warm bread and a fresh list of orders from the townsfolk.</p>\n<p class=\"bb_paragraph\">Plan your day, mix dough, shape loaves, and decorate cakes for festivals and quiet afternoons alike. Each recipe has its own rhythm: some reward patience, others a steady hand. As your reputation grows, new customers arrive with stories to tell and requests to fill.</p>\n<p class=\"bb_paragraph\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/extras/bakery_01.jpg\"></p>\n<h2 class=\"bb_tag\">Features</h2>\n<ul class=\"bb_ul\"><li>Bake more than 40 recipes, from simple sourdough to layered celebration cakes</li><li>Decorate your shop with furniture, plants, and warm lighting</li><li>Meet a cast of villagers who visit with requests and small stories</li><li>Relax at your own pace with no timers and no fail states</li></ul>"
+    }
+  }
+}

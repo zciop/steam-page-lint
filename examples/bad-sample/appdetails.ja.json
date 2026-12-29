@@ -1,0 +1,61 @@
+{
+  "990001": {
+    "success": true,
+    "data": {
+      "type": "game",
+      "steam_appid": 990001,
+      "required_age": 0,
+      "is_free": false,
+      "name": "Bad Sample: 壊れたストアページ",
+      "supported_languages": "English, Korean, Japanese, Simplified Chinese",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990001/header.jpg",
+      "website": "",
+      "pc_requirements": {
+        "minimum": ""
+      },
+      "mac_requirements": {
+        "minimum": ""
+      },
+      "linux_requirements": {
+        "minimum": ""
+      },
+      "developers": [
+        "Bad Dev"
+      ],
+      "publishers": [
+        "Bad Pub"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "screenshots": [
+        {
+          "id": 0,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990001/aaaa1111/ss_aaaa1111.1920x1080.jpg?t=1700000001",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990001/aaaa1111/ss_aaaa1111.600x338.jpg?t=1700000001"
+        },
+        {
+          "id": 1,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990001/aaaa1111/ss_aaaa1111.1920x1080.jpg?t=1700000001",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990001/aaaa1111/ss_aaaa1111.600x338.jpg?t=1700000001"
+        },
+        {
+          "id": 2,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990001/cccc3333/ss_cccc3333.640x360.jpg?t=1700000001",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990001/cccc3333/ss_cccc3333.600x338.jpg?t=1700000001"
+        }
+      ],
+      "movies": [],
+      "genres": [],
+      "release_date": {
+        "coming_soon": true,
+        "date": "Jan 1, 2020"
+      },
+      "short_description": "",
+      "about_the_game": "<h2 class=\"bb_tag\">概要</h2><p>日本語の説明です。これはとても短い概要で、推奨される長さにはまったく足りません。</p>",
+      "detailed_description": "<h2 class=\"bb_tag\">概要</h2><p>日本語の説明です。これはとても短い概要で、推奨される長さにはまったく足りません。</p>"
+    }
+  }
+}

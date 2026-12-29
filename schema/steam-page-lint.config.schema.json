@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/zciop/steam-page-lint/schema/steam-page-lint.config.schema.json",
+  "title": "steam-page-lint configuration",
+  "description": "Configuration file .steam-page-lint.json for steam-page-lint v0.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "appid": {
+      "type": ["integer", "string"],
+      "description": "Steam appid to inspect through the public appdetails API"
+    },
+    "file": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Local input path(s): fixture directory, JSON file, or lang=path pairs"
+    },
+    "langs": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": ["en", "ko", "ja", "zh-Hans"],
+      "description": "Language codes to check (en, ko, ja, zh-Hans, zh-Hant, …)"
+    },
+    "sourceLang": {
+      "type": "string",
+      "default": "en",
+      "description": "Source language used for fallback / translation comparison"
+    },
+    "assetsDir": {
+      "type": "string",
+      "description": "Folder with local Steamworks capsule and screenshot files (SPL-A01…A08)"
+    },
+    "fixtures": {
+      "type": "string",
+      "description": "Fixture directory used instead of the network when appid is set"
+    },
+    "ignore": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^SPL-(A?[0-9]{2})$" },
+      "description": "Rule IDs to skip"
+    },
+    "severity": {
+      "type": "object",
+      "propertyNames": { "pattern": "^SPL-(A?[0-9]{2})$" },
+      "additionalProperties": { "enum": ["error", "warn", "info", "off"] },
+      "description": "Per-rule severity override ('off' disables the rule)"
+    },
+    "cacheTtlHours": {
+      "type": "number",
+      "minimum": 0,
+      "default": 24
+    },
+    "cacheDir": {
+      "type": "string",
+      "default": ".steam-page-lint-cache"
+    },
+    "failOn": {
+      "enum": ["error", "warn", "info", "none"],
+      "default": "error"
+    },
+    "format": {
+      "enum": ["text", "json", "markdown", "sarif"],
+      "default": "text"
+    },
+    "output": {
+      "type": "string"
+    },
+    "fetchHtml": {
+      "type": "boolean",
+      "default": true
+    },
+    "delayMs": {
+      "type": "number",
+      "minimum": 0,
+      "default": 1000
+    }
+  }
+}

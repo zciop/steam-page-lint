@@ -1,0 +1,122 @@
+name: 'steam-page-lint'
+description: 'Pre-launch lint for Steam store pages — 28 rules for screenshots, short description translation fallbacks, About BBCode, requirements and store assets. Emits SARIF 2.1.0.'
+author: 'zciop'
+branding:
+  icon: 'check-square'
+  color: 'blue'
+
+inputs:
+  appid:
+    description: 'Steam appid to inspect through the public appdetails API (leave empty when using file)'
+    required: false
+    default: ''
+  langs:
+    description: 'Comma-separated language codes, e.g. en,ko,ja,zh-Hans'
+    required: false
+    default: 'en,ko,ja,zh-Hans'
+  assets-dir:
+    description: 'Local folder with Steamworks capsules and screenshots (enables SPL-A01…A08)'
+    required: false
+    default: ''
+  file:
+    description: 'Local appdetails fixture directory or JSON file (offline mode, replaces appid)'
+    required: false
+    default: ''
+  fail-on:
+    description: 'Exit non-zero when findings at or above this severity exist: error | warn | info | none'
+    required: false
+    default: 'error'
+  format:
+    description: 'Report format written to report: text | json | markdown | sarif'
+    required: false
+    default: 'markdown'
+  report:
+    description: 'Path of the report file to write'
+    required: false
+    default: 'steam-page-lint-report.md'
+  sarif:
+    description: 'Write a SARIF 2.1.0 report to this path (leave empty to disable)'
+    required: false
+    default: 'steam-page-lint.sarif'
+  config:
+    description: 'Path to .steam-page-lint.json (default: auto-discovered)'
+    required: false
+    default: ''
+  version:
+    description: 'Run a published npm version instead of the bundled copy, e.g. 0.1.0'
+    required: false
+    default: ''
+
+outputs:
+  score:
+    description: 'Steam page score, 0–100 (100 − error×10 − warn×3 − info×1, clamped)'
+    value: ${{ steps.lint.outputs.score }}
+  errors:
+    description: 'Number of error-level findings'
+    value: ${{ steps.lint.outputs.errors }}
+  warnings:
+    description: 'Number of warn-level findings'
+    value: ${{ steps.lint.outputs.warnings }}
+  infos:
+    description: 'Number of info-level findings'
+    value: ${{ steps.lint.outputs.infos }}
+  report:
+    description: 'Path of the written report'
+    value: ${{ inputs.report }}
+  sarif:
+    description: 'Path of the written SARIF report (empty when disabled)'
+    value: ${{ inputs.sarif }}
+
+runs:
+  using: 'composite'
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+
+    - id: lint
+      shell: bash
+      env:
+        SPL_APPID: ${{ inputs.appid }}
+        SPL_LANGS: ${{ inputs.langs }}
+        SPL_ASSETS: ${{ inputs.assets-dir }}
+        SPL_FILE: ${{ inputs.file }}
+        SPL_CONFIG: ${{ inputs.config }}
+        SPL_FAIL_ON: ${{ inputs.fail-on }}
+        SPL_FORMAT: ${{ inputs.format }}
+        SPL_REPORT: ${{ inputs.report }}
+        SPL_SARIF: ${{ inputs.sarif }}
+        SPL_VERSION: ${{ inputs.version }}
+      run: |
+        set -euo pipefail
+        if [ -n "$SPL_VERSION" ]; then
+          CLI=(npx --yes "steam-page-lint@${SPL_VERSION}")
+        else
+          CLI=(node "${GITHUB_ACTION_PATH}/src/cli.mjs")
+        fi
+
+        COMMON=(--langs "$SPL_LANGS")
+        if [ -n "$SPL_APPID" ]; then COMMON+=(--app-id "$SPL_APPID"); fi
+        if [ -n "$SPL_FILE" ]; then COMMON+=(--file "$SPL_FILE"); fi
+        if [ -n "$SPL_ASSETS" ]; then COMMON+=(--assets "$SPL_ASSETS"); fi
+        if [ -n "$SPL_CONFIG" ]; then COMMON+=(--config "$SPL_CONFIG"); fi
+
+        # 1) Outputs from JSON (never fails the step itself)
+        JSON_FILE="$(mktemp)"
+        "${CLI[@]}" "${COMMON[@]}" --format json --fail-on none > "$JSON_FILE"
+        node -e '
+          const fs = require("fs");
+          const j = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
+          const out = [`score=${j.score}`, `errors=${j.summary.error}`, `warnings=${j.summary.warn}`, `infos=${j.summary.info}`];
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, out.join("\n") + "\n");
+        ' "$JSON_FILE"
+        rm -f "$JSON_FILE"
+
+        # 2) Report file (markdown/json/text) + optional SARIF
+        "${CLI[@]}" "${COMMON[@]}" --format "$SPL_FORMAT" --output "$SPL_REPORT" --fail-on none
+        if [ -n "$SPL_SARIF" ]; then
+          "${CLI[@]}" "${COMMON[@]}" --format sarif --output "$SPL_SARIF" --fail-on none
+        fi
+
+        # 3) Human-readable log — its exit code decides the step result
+        "${CLI[@]}" "${COMMON[@]}" --format text --no-color --fail-on "$SPL_FAIL_ON"

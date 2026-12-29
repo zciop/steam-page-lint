@@ -1,0 +1,99 @@
+{
+  "990002": {
+    "success": true,
+    "data": {
+      "type": "game",
+      "steam_appid": 990002,
+      "required_age": 0,
+      "is_free": false,
+      "name": "Good Sample：星光面包店",
+      "supported_languages": "English, Korean, Japanese, Simplified Chinese",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/header.jpg",
+      "website": "https://example.com/starlight-bakery",
+      "pc_requirements": {
+        "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 64-bit</li><li><strong>Processor:</strong> Dual core 2.4 GHz</li><li><strong>Memory:</strong> 8 GB RAM</li><li><strong>Storage:</strong> 2 GB available space</li></ul>"
+      },
+      "mac_requirements": {
+        "minimum": ""
+      },
+      "linux_requirements": {
+        "minimum": ""
+      },
+      "developers": [
+        "Starlight Studio"
+      ],
+      "publishers": [
+        "Starlight Studio"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "price_overview": {
+        "currency": "USD",
+        "initial": 999,
+        "final": 999,
+        "discount_percent": 0,
+        "final_formatted": "$9.99"
+      },
+      "screenshots": [
+        {
+          "id": 0,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot1/ss_shot1.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot1/ss_shot1.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 1,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot2/ss_shot2.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot2/ss_shot2.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 2,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot3/ss_shot3.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot3/ss_shot3.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 3,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot4/ss_shot4.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot4/ss_shot4.600x338.jpg?t=1700000002"
+        },
+        {
+          "id": 4,
+          "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot5/ss_shot5.1920x1080.jpg?t=1700000002",
+          "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/shot5/ss_shot5.600x338.jpg?t=1700000002"
+        }
+      ],
+      "movies": [
+        {
+          "id": 1,
+          "name": "Announcement Trailer",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/movie.jpg"
+        }
+      ],
+      "genres": [
+        {
+          "id": "4",
+          "description": "Casual"
+        },
+        {
+          "id": "28",
+          "description": "Simulation"
+        }
+      ],
+      "release_date": {
+        "coming_soon": true,
+        "date": "Mar 15, 2027"
+      },
+      "categories": [
+        {
+          "id": 2,
+          "description": "Single-player"
+        }
+      ],
+      "short_description": "Good Sample：星光面包店是一款温馨的单人面包房模拟游戏。烤面包、装饰蛋糕，迎接灯火小镇里的街坊邻居。每天清晨挑选食谱，按自己的节奏把小店慢慢经营起来。",
+      "about_the_game": "<h2 class=\"bb_tag\">灯火小镇里的温馨面包房</h2>\n<p class=\"bb_paragraph\">Good Sample：星光面包店是一款关于面粉、炉火与刚出炉面包之宁静喜悦的单人模拟游戏。你接手了灯火小镇边缘的一家小面包房，每个清晨都在温暖的麦香与街坊邻居的新订单中开始。</p>\n<p class=\"bb_paragraph\">规划一天的节奏，揉面、整形、烘烤，再为节庆与悠闲的午后装饰蛋糕。每份食谱都有自己的韵律：有的需要耐心，有的需要利落的手法。随着口碑渐长，新客人会带来各自的故事与请求。</p>\n<p class=\"bb_paragraph\">每个季节都会举办庆典，并带来特别的食材与限定菜单。春天烤草莓塔，夏天做清凉的水果甜点，秋天揉入栗子与红薯的面包，冬天则烤一份温热的史多伦，与镇上的人们分享。</p>\n<p class=\"bb_paragraph\">食材可以在自己的田地里种植，也可以和邻近的农夫交换获得。小麦、黄油与鸡蛋的状态会影响面包的口感与香气，因此挑选好食材的眼光也是一项重要的本领。烤好的面包摆上货架，让客人挑选自己喜欢的口味吧。</p>\n<p class=\"bb_paragraph\">随着小镇的节日临近，订单会变得更加丰富，也会有远道而来的旅人光顾。你可以按自己的节奏安排清晨的备料、午后的烘烤与傍晚的打烊，把每一间小店都布置成理想中的模样。</p>\n<p class=\"bb_paragraph\">家具、绿植与灯光可以自由搭配，让你亲手打造出最舒适的面包房。游戏收录了舒缓的钢琴配乐，配合四季变换的风景，陪你度过安静而满足的每一天。无论是短短十分钟的午休，还是整个慵懒的周末，都可以随时打开小店，烤一炉热腾腾的面包。</p>\n<p class=\"bb_paragraph\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/extras/bakery_zh_01.jpg\"></p>\n<h2 class=\"bb_tag\">主要特色</h2>\n<ul class=\"bb_ul\"><li>从质朴的酸面包到层层叠叠的庆典蛋糕，超过 40 种食谱</li><li>用家具、绿植与温暖灯光装饰小店</li><li>带着小故事与请求来访的镇民们</li><li>没有计时器与失败条件，按自己的节奏慢慢经营</li></ul>",
+      "detailed_description": "<h2 class=\"bb_tag\">灯火小镇里的温馨面包房</h2>\n<p class=\"bb_paragraph\">Good Sample：星光面包店是一款关于面粉、炉火与刚出炉面包之宁静喜悦的单人模拟游戏。你接手了灯火小镇边缘的一家小面包房，每个清晨都在温暖的麦香与街坊邻居的新订单中开始。</p>\n<p class=\"bb_paragraph\">规划一天的节奏，揉面、整形、烘烤，再为节庆与悠闲的午后装饰蛋糕。每份食谱都有自己的韵律：有的需要耐心，有的需要利落的手法。随着口碑渐长，新客人会带来各自的故事与请求。</p>\n<p class=\"bb_paragraph\">每个季节都会举办庆典，并带来特别的食材与限定菜单。春天烤草莓塔，夏天做清凉的水果甜点，秋天揉入栗子与红薯的面包，冬天则烤一份温热的史多伦，与镇上的人们分享。</p>\n<p class=\"bb_paragraph\">食材可以在自己的田地里种植，也可以和邻近的农夫交换获得。小麦、黄油与鸡蛋的状态会影响面包的口感与香气，因此挑选好食材的眼光也是一项重要的本领。烤好的面包摆上货架，让客人挑选自己喜欢的口味吧。</p>\n<p class=\"bb_paragraph\">随着小镇的节日临近，订单会变得更加丰富，也会有远道而来的旅人光顾。你可以按自己的节奏安排清晨的备料、午后的烘烤与傍晚的打烊，把每一间小店都布置成理想中的模样。</p>\n<p class=\"bb_paragraph\">家具、绿植与灯光可以自由搭配，让你亲手打造出最舒适的面包房。游戏收录了舒缓的钢琴配乐，配合四季变换的风景，陪你度过安静而满足的每一天。无论是短短十分钟的午休，还是整个慵懒的周末，都可以随时打开小店，烤一炉热腾腾的面包。</p>\n<p class=\"bb_paragraph\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990002/extras/bakery_zh_01.jpg\"></p>\n<h2 class=\"bb_tag\">主要特色</h2>\n<ul class=\"bb_ul\"><li>从质朴的酸面包到层层叠叠的庆典蛋糕，超过 40 种食谱</li><li>用家具、绿植与温暖灯光装饰小店</li><li>带着小故事与请求来访的镇民们</li><li>没有计时器与失败条件，按自己的节奏慢慢经营</li></ul>"
+    }
+  }
+}

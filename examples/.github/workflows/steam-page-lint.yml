@@ -1,0 +1,40 @@
+name: steam-page-lint
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * 1'   # Monday 09:00 KST
+  push:
+    paths:
+      - 'store_assets/**'
+      - '.steam-page-lint.json'
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  steam-page:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: zciop/steam-page-lint@v1
+        with:
+          appid: '4197610'
+          langs: 'en,ko,ja,zh-Hans'
+          assets-dir: './store_assets'
+          fail-on: error
+          report: steam-page-lint-report.md
+          sarif: steam-page-lint.sarif
+
+      - uses: github/codeql-action/upload-sarif@v4
+        if: always()
+        with:
+          sarif_file: steam-page-lint.sarif
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: steam-page-lint-report
+          path: steam-page-lint-report.md
