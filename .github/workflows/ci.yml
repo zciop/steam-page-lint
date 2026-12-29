@@ -1,0 +1,46 @@
+name: CI
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    name: Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+      - name: examples (bad-sample exits 1, good-sample exits 0)
+        run: |
+          set +e
+          node src/cli.mjs --file examples/bad-sample --assets examples/bad-sample/assets --no-color > /dev/null; bad=$?
+          node src/cli.mjs --file examples/good-sample --assets examples/good-sample/assets --no-color > /dev/null; good=$?
+          set -e
+          echo "bad-sample=$bad (want 1), good-sample=$good (want 0)"
+          [ "$bad" -eq 1 ] && [ "$good" -eq 0 ]
+      - name: real fixture 4197610 offline (Korean fallback detected)
+        run: |
+          set +e
+          node src/cli.mjs --app-id 4197610 --fixtures examples/fixtures/4197610 --langs en,ko,ja,zh-Hans --format json > fixture.json; code=$?
+          set -e
+          node -e 'const j=JSON.parse(require("fs").readFileSync("fixture.json","utf8")); const ids=j.issues.map(i=>i.id); if(j.appid!==4197610||j.score!==79||!ids.includes("SPL-008")) process.exit(1); console.log("4197610 fixture ok — score", j.score, "issues", ids.join(","))'
+          [ "$code" -eq 1 ]
+      - name: SARIF 2.1.0 report
+        run: |
+          node src/cli.mjs --file examples/bad-sample --assets examples/bad-sample/assets --format sarif --output steam.sarif --fail-on none
+          node -e 'const s=JSON.parse(require("fs").readFileSync("steam.sarif","utf8")); if(s.version!=="2.1.0"||s.runs[0].tool.driver.rules.length!==28||!s.runs[0].results.length) process.exit(1)'
+      - name: markdown report
+        run: |
+          node src/cli.mjs --file examples/bad-sample --assets examples/bad-sample/assets --format markdown --output report.md --fail-on none
+          grep -q "steam-page-lint report" report.md
