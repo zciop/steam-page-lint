@@ -1,0 +1,92 @@
+name: Steam 스토어 다국어 QA — 무료 3줄 진단 / 유료 리포트 신청
+description: 스팀 AppID 또는 스토어 URL로 무료 3줄 진단(또는 ₩49,000 / ₩149,000 리포트)을 신청합니다.
+title: "[QA] 게임명 — AppID"
+labels: ["qa-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 신청 전에 읽어 주세요
+
+        - **무료 3줄 진단**: AppID만 알려 주시면 `steam-page-lint` 원격 20룰을 돌려 3줄로 요약해 이 이슈에 답으로 남깁니다.
+        - **유료 리포트**: 본편 ₩49,000(게임 1개) · 딥 ₩149,000(경쟁작 비교·스크린샷 카피·출시 체크리스트 포함).
+        - 도구는 공개 오픈소스(MIT)이고, 유료 상품은 **제가 대신 돌려 정리해 드리는 리포트**입니다.
+        - 공개 페이지(`appdetails` API + 스토어 HTML)만 읽습니다 — Steam 계정·Steamworks 키는 받지 않습니다.
+        - 회신: 영업일 2~3일 안에 이 이슈 댓글로 답드립니다.
+
+  - type: input
+    id: appid
+    attributes:
+      label: Steam AppID 또는 스토어 URL
+      placeholder: 예) 4197610 또는 https://store.steampowered.com/app/4197610/
+    validations:
+      required: true
+
+  - type: input
+    id: game
+    attributes:
+      label: 게임 이름
+      placeholder: "예) Librarian: Tidy Up the Arcane Library!"
+
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 출시 상태
+      options:
+        - 곧 출시 (출시일 확정)
+        - 곧 출시 (날짜 미정 / 분기 표기)
+        - 이미 출시
+        - 데모만 있음
+    validations:
+      required: true
+
+  - type: dropdown
+    id: plan
+    attributes:
+      label: 원하는 것
+      options:
+        - 무료 3줄 진단
+        - 본편 리포트 — ₩49,000
+        - 딥 리포트 — ₩149,000
+        - 아직 모르겠음 (무료 3줄 진단 먼저)
+    validations:
+      required: true
+
+  - type: input
+    id: langs
+    attributes:
+      label: 점검할 언어 (기본 en,ko,ja,zh-Hans)
+      placeholder: en,ko,ja,zh-Hans
+
+  - type: dropdown
+    id: assets
+    attributes:
+      label: 캡슐·스크린샷 자산 폴더를 줄 수 있나요? (자산 8룰용)
+      options:
+        - 예 — Steamworks 업로드용 캡슐/스크린샷 파일이 있음
+        - 아니요 — 공개 스토어 페이지만 점검
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: 연락받을 이메일 (선택)
+      description: 유료 리포트 진행 시에만 사용합니다. 비워 두면 이 이슈 댓글로 답합니다.
+      placeholder: name@example.com
+
+  - type: textarea
+    id: note
+    attributes:
+      label: 걱정되는 부분 (선택)
+      description: 예) "한국어가 영어로 보인다는 말을 들었다", "Next Fest 전에 페이지를 정리하고 싶다"
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 확인
+      options:
+        - label: 공개 Steam 페이지를 읽는 정적 점검이며, 번역의 의미 품질(LLM 평가)은 포함하지 않는다는 범위를 확인했습니다.
+          required: true
+        - label: 이 이슈는 공개 게시판입니다. 계정 정보·비공개 정보를 올리지 않겠습니다.
+          required: true
