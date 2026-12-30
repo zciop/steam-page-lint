@@ -17,6 +17,28 @@
 
 > **Scope, honestly (정직한 범위):** v0.1.0 is a **static, deterministic preflight** over public Steam data (`appdetails` API + store HTML) and local asset files. The 20 remote rules and 8 asset rules shipped are all implemented and tested. Four Steamworks checks that need a real browser render or the Steamworks back office are **not automated** and are listed under [Limitations & roadmap](#limitations--roadmap): capsule text ban, logo legibility, Library hero safe area (860×380), and the 5 gameplay-tagged screenshots.
 
+**Paid multilingual QA report (free 3-line diagnosis → ₩49,000, deep ₩149,000)** — send a Steam app ID; I run `steam-page-lint` (28 rules) across your store page languages, add the 4 manual checks the tool can't automate, and return a report with fix-ready copy. Open a `qa-request` issue to apply. The tool itself stays free (MIT).
+
+## 유료 점검 — Steam 스토어 다국어 QA 리포트
+
+무료 CLI·GitHub Action(`steam-page-lint`)은 그대로 MIT로 공개되어 있습니다. 유료 상품은 **제가 대신 돌려 드리는 리포트**입니다.
+
+**무료 3줄 진단** — 스팀 AppID/URL만 주시면 원격 20룰로 점검해 **3줄 요약**을 무료로 회신합니다. → [이슈: 무료 3줄 진단 / 유료 리포트 신청](../../issues/new?template=qa-request.yml)
+
+| | 무료 3줄 진단 | 본편 ₩49,000 | 딥 ₩149,000 |
+|---|---|---|---|
+| 28룰 자동 점검 (원격 20 · `en,ko,ja,zh-Hans`) | 3줄 요약 | 전체 리포트 (HTML/MD) | 전체 리포트 |
+| 자산 8룰 (`SPL-A01`~`A08`) | — | 자산 폴더 제공 시 | 자산 폴더 제공 시 |
+| 수동 확인 4항목* | — | ✓ | ✓ |
+| 고칠 문구·체크리스트 | — | ✓ | ✓ |
+| 경쟁작 비교 · 스크린샷 카피 제안 | — | — | ✓ |
+
+\* 캡슐 문구 금지 · 로고 가독성 · Library hero 안전영역(860×380) · 게임플레이 태그 스크린샷 5장 — [Limitations & roadmap](#limitations--roadmap)대로 자동화하지 않는 4항목입니다.
+
+**정직한 범위** — v0.1.0은 공개 Steam 데이터(`appdetails` + 스토어 HTML)와 로컬 자산 파일만 보는 정적 프리플라이트입니다. 번역의 의미 품질은 판정하지 않고 **원문과 같은지(폴백)만** 결정론적으로 봅니다. LLM 번역 평가는 이 리포트에 포함되지 않습니다. 브라우저 렌더·Steamworks 백오피스가 필요한 항목은 자동화하지 않았습니다.
+
+**무료로 직접 돌려 보기** — `node src/cli.mjs --app-id <appid> --langs en,ko,ja,zh-Hans --format markdown`
+
 ---
 
 ## Quick start
