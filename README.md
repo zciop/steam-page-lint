@@ -17,6 +17,8 @@
 
 > **Scope, honestly (정직한 범위):** v0.1.0 is a **static, deterministic preflight** over public Steam data (`appdetails` API + store HTML) and local asset files. The 20 remote rules and 8 asset rules shipped are all implemented and tested. Four Steamworks checks that need a real browser render or the Steamworks back office are **not automated** and are listed under [Limitations & roadmap](#limitations--roadmap): capsule text ban, logo legibility, Library hero safe area (860×380), and the 5 gameplay-tagged screenshots.
 
+**▶ 라이브 데모 (브라우저 · 설치 없음):** <https://zciop.github.io/steam-page-lint/> — 실제 스팀 게임 3종의 공개 데이터(Slotbound 100점 · The Falling Skies 47점 · Pinch N Roll 9점)로 **무료 3줄 진단 → 잠금 28룰 리포트 UI**를 바로 체험할 수 있습니다. 같은 단일 HTML이 [`docs/steam-page-lint-audit.html`](docs/steam-page-lint-audit.html)에도 있고, 브라우저 이식 엔진과 빌드 소스는 [`web/`](web/)에 있습니다(오프라인 동작 · 외부 요청 0).
+
 **Paid multilingual QA report (free 3-line diagnosis → ₩49,000, deep ₩149,000)** — send a Steam app ID; I run `steam-page-lint` (28 rules) across your store page languages, add the 4 manual checks the tool can't automate, and return a report with fix-ready copy. Open a [`qa-request` issue](https://github.com/zciop/steam-page-lint/issues/new?template=qa-request.yml) to apply. The tool itself stays free (MIT).
 
 ## 유료 점검 — Steam 스토어 다국어 QA 리포트
@@ -275,6 +277,7 @@ Roadmap: sticky PR comment reporter (needs `GITHUB_TOKEN`), multi-app config, LL
 - Tags: `v0.1.0` (release) and `v1` (moving major tag)
 - CI: GitHub Actions on Node 18 / 20 / 22 — `npm test`, bad/good sample exit codes, SARIF validation
 - npm: **not published yet** (`npm publish --access public` once a maintainer logs in)
+- Web audit prototype (v0.2): GitHub Pages <https://zciop.github.io/steam-page-lint/> — `docs/index.html` (+ `docs/steam-page-lint-audit.html`), source in `web/` (see [web/README.md](web/README.md)). Checkout buttons are still `aria-disabled` placeholders until a Polar/Gumroad product exists; the live page works offline on the 3 built-in samples, and an arbitrary AppID needs the local proxy `node web/serve.mjs` (Steam's API does not allow CORS).
 
 ## License
 
