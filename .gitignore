@@ -2,3 +2,5 @@ node_modules/
 .steam-page-lint-cache/
 *.sarif
 .test-tmp/
+web/.proxy-cache/
+web/fixtures/
